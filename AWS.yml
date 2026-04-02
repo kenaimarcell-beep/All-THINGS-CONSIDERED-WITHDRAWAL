@@ -1,5 +1,4 @@
-version: 0.2
-
+version: 2
 phases:
   install:
     runtime-versions:
@@ -11,4 +10,4 @@ phases:
       - npm run build
 artifacts:
   files:
-    - '**/*'
+    - "pre/post":
